@@ -115,6 +115,8 @@
     promos.push('<a class="nn-house" href="' + (deep ? '../' : '') + 'api.html">' +
       '<strong>These calculators, as an API</strong><span>Free developer key in seconds — 200 calls a month, no card. Pro from $5/mo \u2192</span></a>');
     
+    promos.push('<a class="nn-house" href="https://monstercalculator.org/embeds.html">' +
+      '<strong>Embed these calculators anywhere</strong><span>White-label embeds for your site, with API access included — Embeds Pro \u2192</span></a>');
     var h = 0; for (var i = 0; i < location.pathname.length; i++) h = (h * 31 + location.pathname.charCodeAt(i)) >>> 0;
     return promos[h % promos.length];
   }
